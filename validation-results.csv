@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input: check the supplied RUN-0001 record",,,,
+T02,"Missing input: test a copy with one field blank",,,,
+T03,"Constraint: test a copy with duration_seconds set to -1",,,,
