@@ -1,4 +1,4 @@
 test_id,test_case,expected,observed,pass_fail,evidence
 T01,"Normal input: check the supplied RUN-0001 record","All five fields are present; duration_seconds is zero or greater","RUN-0001 has all five fields; duration_seconds = 41",Pass,"working-data.csv, RUN-0001"
-T02,"Missing input: test a copy with one field blank",,,,
-T03,"Constraint: test a copy with duration_seconds set to -1",,,,
+T02,"Missing input: test a copy with one field blank","The blank field should be identifiable for review","stage is blank in TEST-EMPTY","Pass","test-missing-input.csv"
+T03,"Constraint: test a copy with duration_seconds set to -1","duration_seconds should be zero or greater, per documented assumption","TEST-NEGATIVE has duration_seconds = -1, below the assumed minimum","Pass","test-negative-duration.csv"
